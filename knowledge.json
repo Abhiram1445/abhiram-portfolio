@@ -1,0 +1,130 @@
+[
+  {
+    "id": "profile",
+    "title": "About Abhiram A S",
+    "keywords": [
+      "about",
+      "who",
+      "bio",
+      "education",
+      "degree",
+      "college",
+      "location",
+      "contact",
+      "email",
+      "hire"
+    ],
+    "content": "Abhiram A S is an Applied AI and ML Engineer based in Kollam, Kerala. He holds a B.Tech in Electronics and Communication Engineering from Vidya Academy of Science and Technology Technical Campus (May 2026, 8.15/10 CGPA). He specializes in LLM fine-tuning, hybrid RAG, agentic AI workflows, computer vision, and TinyML."
+  },
+  {
+    "id": "skills",
+    "title": "Technical Skills",
+    "keywords": [
+      "skills",
+      "stack",
+      "tech",
+      "languages",
+      "python",
+      "pytorch",
+      "tensorflow",
+      "fastapi",
+      "rag",
+      "llm",
+      "tools"
+    ],
+    "content": "Languages & Backend: Python, SQL, MySQL, FastAPI, Streamlit, C, Embedded C. AI & ML: TensorFlow, Keras, PyTorch, Scikit-learn, Word2Vec, TF-IDF, Computer Vision, TinyML (ESP32, ToF sensors). LLMs & Fine-Tuning: SFT, PEFT, LoRA, 4-bit QLoRA, DPO, Hugging Face Transformers, TRL, bitsandbytes. RAG & Agentic AI: LangChain, LangGraph, Qdrant, FastEmbed, BM25, MCP, JSON Tool Calling, Groq API. Deployment: Google Colab, Modal, Render, Hugging Face Hub, WSL."
+  },
+  {
+    "id": "project_ksdma",
+    "title": "KSDMA Kerala Disaster-Response Agentic AI",
+    "keywords": [
+      "ksdma",
+      "disaster",
+      "kerala",
+      "orange book",
+      "qdrant",
+      "langgraph",
+      "mcp",
+      "qwen",
+      "render",
+      "modal"
+    ],
+    "content": "An end-to-end citizen triage and geospatial decision-support prototype for Kerala disaster response. Uses 4-bit QLoRA and DPO fine-tuned Qwen2.5-3B-Instruct models (Abhiram14/qwen2.5-3b-kerala-disaster-parser-sft-dpo), hybrid RAG (Qdrant, FastEmbed, BM25) over the KSDMA Orange Book, a 13,907-row Kerala geocoding dataset, a 6,377-camp relief database, FastMCP tools with Open-Meteo weather data, a LangGraph human-in-the-loop workflow, and a Leaflet tactical map deployed on Modal and Render (https://ksdma-disaster-agent.onrender.com/)."
+  },
+  {
+    "id": "project_travelbooker",
+    "title": "Qwen2.5-7B TravelBooker CRM (WhatsApp Bot)",
+    "keywords": [
+      "travel",
+      "travelbooker",
+      "whatsapp",
+      "manglish",
+      "crm",
+      "qlora",
+      "dpo",
+      "tool calling",
+      "7b"
+    ],
+    "content": "An autonomous WhatsApp travel-booking bot handling English and Manglish messages with structured JSON tool calling (create_travel_lead, book_trip_package, check_booking_status). Fine-tuned from Qwen/Qwen2.5-7B-Instruct using 4-bit QLoRA (r=16, alpha=32) and DPO. Adapter published on Hugging Face as Abhiram14/Qwen2.5-7B-TravelBooker-CRM-LoRA, integrated with FastAPI, ngrok, and Meta's WhatsApp Cloud API."
+  },
+  {
+    "id": "project_sensewalk",
+    "title": "SenseWalk (Wearable AI Navigation)",
+    "keywords": [
+      "sensewalk",
+      "esp32",
+      "tinyml",
+      "tof",
+      "visually impaired",
+      "hardware",
+      "paper",
+      "icist",
+      "research"
+    ],
+    "content": "A wearable AI-powered navigation assistance system for visually impaired users integrating ESP32, camera-based image classification, Time-of-Flight (ToF) sensors, and TensorFlow TinyML models for real-time voice guidance. Presented as a research paper at ICIST 2026."
+  },
+  {
+    "id": "project_cv_ml",
+    "title": "Cataract Detector & Heart Disease Predictor",
+    "keywords": [
+      "cataract",
+      "eye",
+      "mobilenet",
+      "heart",
+      "disease",
+      "streamlit",
+      "logistic regression"
+    ],
+    "content": "Cataract and Eye Disease Detector built with TensorFlow/Keras transfer learning (MobileNetV2) and a Streamlit inference app. Heart Disease Prediction App built with Python, Streamlit, Scikit-learn Logistic Regression, and MinMaxScaler across 13 patient attributes."
+  },
+  {
+    "id": "experience",
+    "title": "Experience & Leadership",
+    "keywords": [
+      "experience",
+      "internship",
+      "zoople",
+      "edunet",
+      "ibm",
+      "aicte",
+      "ieee",
+      "nss",
+      "secretary"
+    ],
+    "content": "1) Data Science, ML & GenAI Intern at Zoople Technologies (6 months): built end-to-end ML/DL workflows (Python, SQL, Pandas, TensorFlow), Word2Vec NLP pipelines, RAG workflows, LangChain agents, and FastAPI endpoints. 2) AI & IBM Cloud Intern at Edunet (IBM SkillsBuild, AICTE, June\u2013July 2025): Python ML workflows on IBM Cloud Lite and Watson Studio. 3) Secretary, IEEE Student Branch VAST TC (Jan 2025\u2013Jan 2026): organized 10+ technical workshops and events. 4) Volunteer Secretary, NSS (Aug 2024\u2013Aug 2025)."
+  },
+  {
+    "id": "certifications",
+    "title": "Certifications",
+    "keywords": [
+      "certifications",
+      "certificate",
+      "harvard",
+      "cs50",
+      "oracle",
+      "oci",
+      "cloud"
+    ],
+    "content": "1) CS50's Introduction to Artificial Intelligence with Python \u2014 Harvard University (Issued Oct 2026, ID: 91cf560e-5997-44fb-a507-b434657d3647). 2) Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate \u2014 Oracle University (2025, ID: 322972925OCI25AICFA)."
+  }
+]

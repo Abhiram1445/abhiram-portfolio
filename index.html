@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abhiram A S | Applied AI & ML Engineer</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="logo">abhiram<span>.ai</span></a>
+      <nav class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <p class="eyebrow">Kollam, Kerala &middot; B.Tech ECE (2026)</p>
+      <h1>Abhiram A S</h1>
+      <p class="subtitle">Applied AI &amp; ML Engineer specializing in <strong>LLM Fine-Tuning</strong>, <strong>Hybrid RAG</strong>, <strong>Agentic Workflows</strong>, and <strong>Edge AI / TinyML</strong>.</p>
+      <div class="cta-row">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="https://huggingface.co/Abhiram14" target="_blank" rel="noopener" class="btn btn-secondary">Hugging Face</a>
+        <a href="https://github.com/YOUR_GITHUB" target="_blank" rel="noopener" class="btn btn-secondary">GitHub</a>
+        <a href="assets/resume.pdf" download class="btn btn-secondary">Resume PDF</a>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-header">
+        <h2>Featured Projects</h2>
+        <p>End-to-end applied AI systems from model training and tool calling to live deployment.</p>
+      </div>
+      <div class="project-grid">
+        <article class="card featured">
+          <div class="card-top">
+            <span class="badge">Agentic AI &middot; Live</span>
+            <a href="https://ksdma-disaster-agent.onrender.com/" target="_blank" rel="noopener" class="card-link">Live Demo &rarr;</a>
+          </div>
+          <h3>KSDMA Kerala Disaster-Response Agentic AI</h3>
+          <p>Citizen triage and geospatial decision-support system built with 4-bit QLoRA &amp; DPO fine-tuned Qwen2.5-3B models, Qdrant + FastEmbed + BM25 hybrid RAG over the KSDMA Orange Book, FastMCP weather tools, and a LangGraph human-in-the-loop workflow across 13,907 localities and 6,377 relief camps.</p>
+          <div class="tags">
+            <span>Qwen2.5-3B</span><span>QLoRA / DPO</span><span>Qdrant</span><span>LangGraph</span><span>MCP</span><span>Modal / Render</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="badge">LLM Fine-Tuning</span>
+            <a href="https://huggingface.co/Abhiram14/Qwen2.5-7B-TravelBooker-CRM-LoRA" target="_blank" rel="noopener" class="card-link">HF Adapter &rarr;</a>
+          </div>
+          <h3>Qwen2.5-7B TravelBooker CRM</h3>
+          <p>Autonomous WhatsApp travel-booking bot handling English and Manglish messages with structured JSON tool calling. Fine-tuned with 4-bit QLoRA and DPO, integrated via FastAPI, ngrok, and Meta WhatsApp Cloud API.</p>
+          <div class="tags">
+            <span>Qwen2.5-7B</span><span>Tool Calling</span><span>FastAPI</span><span>WhatsApp API</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="badge">Edge AI &middot; ICIST 2026</span>
+          </div>
+          <h3>SenseWalk: Wearable AI Navigation</h3>
+          <p>Real-time voice-guided navigation assistant for visually impaired users combining ESP32, camera-based image classification, Time-of-Flight (ToF) sensors, and TensorFlow TinyML. Presented at ICIST 2026.</p>
+          <div class="tags">
+            <span>ESP32</span><span>TinyML</span><span>TensorFlow</span><span>ToF Sensors</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="badge">Computer Vision &amp; ML</span>
+          </div>
+          <h3>Cataract Detector &amp; Heart Disease App</h3>
+          <p>MobileNetV2 transfer-learning cataract and eye disease classifier built in TensorFlow/Keras, alongside a Scikit-learn Logistic Regression heart disease predictor with MinMaxScaler, both served via Streamlit.</p>
+          <div class="tags">
+            <span>MobileNetV2</span><span>Keras</span><span>Scikit-learn</span><span>Streamlit</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-header">
+        <h2>Technical Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h4>LLMs &amp; Fine-Tuning</h4>
+          <div class="tags">
+            <span>SFT</span><span>PEFT</span><span>LoRA</span><span>4-bit QLoRA</span><span>DPO</span><span>Transformers</span><span>TRL</span><span>bitsandbytes</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>RAG &amp; Agentic AI</h4>
+          <div class="tags">
+            <span>LangGraph</span><span>LangChain</span><span>Qdrant</span><span>FastEmbed</span><span>BM25</span><span>MCP</span><span>Tool Calling</span><span>Groq API</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>ML, DL &amp; Vision</h4>
+          <div class="tags">
+            <span>TensorFlow</span><span>Keras</span><span>PyTorch</span><span>Scikit-learn</span><span>Word2Vec</span><span>TF-IDF</span><span>TinyML</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Backend, Hardware &amp; Cloud</h4>
+          <div class="tags">
+            <span>Python</span><span>SQL</span><span>MySQL</span><span>FastAPI</span><span>Streamlit</span><span>C / Embedded C</span><span>ESP32</span><span>Modal</span><span>Render</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="section-header">
+        <h2>Experience &amp; Certifications</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="time">6 Months</span>
+          <div>
+            <h3>Data Science, ML &amp; GenAI Intern &mdash; Zoople Technologies</h3>
+            <p>Built end-to-end ML/DL workflows with Python, SQL, Pandas, and TensorFlow, Word2Vec NLP pipelines, RAG workflows, LangChain agents, and FastAPI endpoints.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <span class="time">Jun &ndash; Jul 2025</span>
+          <div>
+            <h3>AI &amp; IBM Cloud Intern &mdash; Edunet (IBM SkillsBuild, AICTE)</h3>
+            <p>Implemented Python machine learning workflows on IBM Cloud Lite and Watson Studio.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <span class="time">Jan 2025 &ndash; Jan 2026</span>
+          <div>
+            <h3>Secretary &mdash; IEEE Student Branch VAST TC</h3>
+            <p>Organized 10+ technical workshops, student events, and executive committee selections.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <span class="time">Certifications</span>
+          <div>
+            <h3>CS50&apos;s Introduction to AI with Python &mdash; Harvard University (Oct 2026)</h3>
+            <p>Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate (2025).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-box">
+      <h2>Let&apos;s Build Together</h2>
+      <p>Open to fresher and entry-level AI/ML Engineering and Data Science roles in Kochi, Thiruvananthapuram, or remote.</p>
+      <div class="cta-row center">
+        <a href="mailto:YOUR_EMAIL@example.com" class="btn btn-primary">Email Me</a>
+        <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn</a>
+        <a href="https://github.com/YOUR_GITHUB" target="_blank" rel="noopener" class="btn btn-secondary">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Abhiram A S &middot; Built with client-side RAG &amp; hosted on GitHub Pages.</p>
+  </footer>
+
+  <button id="chat-toggle" class="chat-toggle" aria-label="Ask my portfolio AI">Ask AI</button>
+
+  <div id="chat-widget" class="chat-widget hidden">
+    <div class="chat-header">
+      <div>
+        <strong>Portfolio Assistant</strong>
+        <span class="chat-status">RAG &middot; Local Knowledge Base</span>
+      </div>
+      <button id="chat-close" class="chat-close" aria-label="Close chat">&times;</button>
+    </div>
+    <div id="chat-messages" class="chat-messages">
+      <div class="msg bot">Hi! Ask me anything about Abhiram&apos;s projects, fine-tuning stack, internships, or certifications.</div>
+    </div>
+    <form id="chat-form" class="chat-input-row">
+      <input id="chat-input" type="text" placeholder="e.g., Tell me about the KSDMA project..." autocomplete="off" required>
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
